@@ -80,6 +80,11 @@
       "id": "aero-acres",
       "name": "Aero Acres",
       "version": 2
+    },
+    {
+      "id": "rad-dad",
+      "name": "Rad Dad",
+      "version": 1
     }
   ],
   "roshChodesh": {
