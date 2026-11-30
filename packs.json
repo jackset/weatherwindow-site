@@ -75,6 +75,11 @@
       "id": "contribution-man",
       "name": "Contribution Man",
       "version": 1
+    },
+    {
+      "id": "aero-acres",
+      "name": "Aero Acres",
+      "version": 1
     }
   ],
   "roshChodesh": {
