@@ -70,6 +70,11 @@
       "id": "flakey-jakey",
       "name": "Flakey Jakey",
       "version": 1
+    },
+    {
+      "id": "contribution-man",
+      "name": "Contribution Man",
+      "version": 1
     }
   ],
   "roshChodesh": {
