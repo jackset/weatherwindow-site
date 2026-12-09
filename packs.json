@@ -180,6 +180,16 @@
         "version": 1
       },
       "message": "Full Hallel, Gam Sebabooney!"
+    },
+    {
+      "dates": [
+        "2026-12-11"
+      ],
+      "art": {
+        "id": "sebabooney-hanukkah-8",
+        "version": 1
+      },
+      "message": "Full Hallel, Gam Sebabooney!"
     }
   ]
 }
