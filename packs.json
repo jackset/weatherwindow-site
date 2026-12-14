@@ -190,6 +190,17 @@
         "version": 2
       },
       "message": "Shabbat Shalom & Chag Sameach!"
+    },
+    {
+      "dates": [
+        "2026-12-14"
+      ],
+      "art": {
+        "id": "aero-birthday",
+        "name": "Aero",
+        "version": 1
+      },
+      "message": "Happy Birthday Aero!"
     }
   ]
 }
